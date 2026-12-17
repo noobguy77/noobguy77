@@ -15,8 +15,7 @@
 
 **About Me!**
 
-- 👨🏽‍💻 Software Engineer @ DigitalOcean 🦈
-
+- 👨🏽‍💻 Software Engineer 
 
 
 **Skills:**
